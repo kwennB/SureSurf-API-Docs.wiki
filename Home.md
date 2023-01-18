@@ -124,3 +124,6 @@ In the request, you submit the authorization through a query string URL. The end
 For demonstration purposes, the response is assigned to the `response` argument of the `done` method, and then written out to the `surfheight` tag on the page.
 
 We're just getting the surf height, but there's a lot of other data you could choose to display.
+
+
+**Documentation Author:** ***Blessing Ene Anyebe***
